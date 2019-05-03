@@ -11,5 +11,9 @@
 * **GUI  (англ. Graphical user interface)** —  разновидность пользовательского интерфейса, в котором элементы интерфейса (меню, кнопки, значки, списки и т. п.), представленные пользователю на дисплее, исполнены в виде графических изображений.
 
 ## Навигация
-[Introduction](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/Introduction)
+* [Introduction](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/Introduction)
+* [Overall Description](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/Overall-Description)
+* [System Features (FR)](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/System-Features-(FR))
+* [External Interface Requirements (NFR)](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/External-Interface-Requirements-(NFR))
+* [Other Nonfunctional Requirements (NFR)](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/Other-Nonfunctional-Requirements-(NFR))
 
