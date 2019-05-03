@@ -13,6 +13,9 @@
 * [External Interface Requirements (NFR)](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/External-Interface-Requirements-(NFR))
 * [Other Nonfunctional Requirements (NFR)](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/Other-Nonfunctional-Requirements-(NFR))
 
+## User Story
+[Перейти к пользовательским историям](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/User-Story)
+
 ## Основные термины:
 * **AppCompat** — библиотека поддержки Android содержит несколько библиотечных пакетов, которые могут быть включены в приложение. Каждая из этих библиотек поддерживает определенный диапазон версий платформы Android и набор функций.
 * **Расширение имени файла** — последовательность символов, добавляемых к  и предназначенных для идентификации типа (формата) файла. Это один из распространённых способов, с помощью которых пользователь или программное обеспечение компьютера может определить тип данных, хранящихся в файле.
