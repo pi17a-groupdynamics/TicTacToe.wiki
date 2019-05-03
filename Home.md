@@ -1,6 +1,6 @@
 # Игра «Крестики-нолики».
 ## Авторы проекта:
-* [Музычин Владислав Геннадиевич](https://github.com/Crosska)
+* [Музычин Владислав Геннадиевич](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/Vladislav-Muzichin)
 * [Чушко Данил Игоревич](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/Danil-Chushko)
 
 ## Задание
