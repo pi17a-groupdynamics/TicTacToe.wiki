@@ -1,7 +1,7 @@
 # Игра «Крестики-нолики».
 ## Авторы проекта:
 * [Музычин Владислав Геннадиевич](https://github.com/Crosska)
-* [Чушко Данил Игоревич](https://github.com/flatdesign)
+* [Чушко Данил Игоревич](https://github.com/pi17a-groupdynamics/TicTacToe/wiki/Danil-Chushko)
 
 ## Задание
 Реализовать игру "Крестики-нолики"
